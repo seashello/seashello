@@ -1,16 +1,15 @@
-## Hi there 👋
+# seasHELLO! 👋
 
-<!--
-**seashello/seashello** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```seashello={"Name": "Michelle",
+"Role": "data science student at UCSD",
+"Pipeline": ['learning data science', 'teaching data science', 'researching data science'],
+"Shoutout": ['DSC 10', 'DSTL Lab', 'HDSI'],
+"Fluent": ["Python", "SQL"]
+"Comfortable": ["Java", "Typescript", "R"],
+"Interests": ['guitar', 'bouldering', 'deep conversations', 'sunsets'],
+"Goals": ["make an impact", "keep learning", "help others", "V5"]}
 
-Here are some ideas to get you started:
+print("S", seashello["Name"].replace("chel", "").upper(), "!!! :)"]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# m5hong@ucsd.edu
+```
