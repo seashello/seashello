@@ -12,9 +12,6 @@ As a 8+ quarter course staff for **DSC 10**, I've contributed to numerous websit
 - Linkedin: www.linkedin.com/in/michelle-k-hong
 - Email: m5hong@ucsd.edu / michellehongx@gmail.com
 
-
-[![Michelle's GitHub stats](https://github-readme-stats.vercel.app/api?username=seashello)](https://github.com/anuraghazra/github-readme-stats)
-
 ```
 seashello={"Name": "Michelle",
 "Role": "data science student at UCSD",
